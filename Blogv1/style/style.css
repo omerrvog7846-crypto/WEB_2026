@@ -1,0 +1,35 @@
+#container{
+    width: 90%;
+    height: 800px;
+    border-radius: 10px;
+    border: 2px solid lightgray;
+    margin: 0px auto;
+}
+header{
+    width: 97%;
+    height: 90px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    background-color: darkblue;
+}
+h1{
+    margin: 0px;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 10px;
+}
+nav ul li{
+    background-color: rgb(102, 112, 153);
+    padding: 10px ;
+    border-radius: 10px;
+    
+
+}
+nav ul li a {
+   color: white;
+   
+}
