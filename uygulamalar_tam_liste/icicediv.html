@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İç İçe Dikdörtgenler</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #006400;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 870px;
+            aspect-ratio: 870 / 610;
+            background-color: #2875a6;
+            border: 11px solid #050b08;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .green {
+            width: 80%;
+            height: 73%;
+            background-color: #278b2e;
+            border: 10px solid #050b08;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .yellow {
+            width: 71%;
+            height: 75%;
+            background-color: #f4c21b;
+            border: 10px solid #050b08;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .red {
+            width: 55%;
+            height: 50%;
+            background-color: #d8321c;
+            border: 10px solid #050b08;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 95%;
+                border-width: 7px;
+            }
+
+            .green,
+            .yellow,
+            .red {
+                border-width: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="green">
+            <div class="yellow">
+                <div class="red"></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
