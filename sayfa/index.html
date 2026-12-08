@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="ss.css">
+    <title>CSS Öğreniyorum</title>
+</head>
+
+<body>
+
+    <h1>CSS Özellikleri</h1>
+
+   
+    <div class="baykus">
+
+        <div class="kulak sol"></div>
+        <div class="kulak sag"></div>
+
+        <div class="gozler">
+            <div class="goz">
+                <div class="goz-bebegi"></div>
+            </div>
+
+            <div class="goz">
+                <div class="goz-bebegi"></div>
+            </div>
+        </div>
+
+        <div class="gaga"></div>
+
+    </div>
+
+  
+
+    <p id="font-size">Bu yazının boyutu değiştirildi.</p>
+
+    <p id="font-style">Bu yazı italik yazılmıştır.</p>
+
+    <p id="font-weight">Bu yazı kalın yazılmıştır.</p>
+
+    <p id="font-family">Bu yazının font tipi Verdana'dır.</p>
+
+    <p id="color">Bu yazının rengi mavidir.</p>
+
+    <p id="letter-spacing">Harfler arasındaki mesafe ayarlanmıştır.</p>
+
+    <p id="word-spacing">Kelimeler arasındaki mesafe ayarlanmıştır.</p>
+
+    <p id="word-wrap">
+        Bu yazı belirli bir alana sığmadığında alt satıra geçecektir.
+    </p>
+
+    <p id="line-height">
+        Bu yazının satır yüksekliği ayarlanmıştır.
+        İkinci satır buradadır.
+    </p>
+
+    <p id="text-transform">css öğreniyorum</p>
+
+    <p id="text-decoration">Bu yazının altında çizgi vardır.</p>
+
+    <p id="text-align">Bu yazı ortalanmıştır.</p>
+
+    <p id="text-indent">
+        Bu paragrafın başlangıç girintisi ayarlanmıştır.
+    </p>
+
+    <p id="text-shadow">Bu yazının gölgesi vardır.</p>
+
+    <p id="text-overflow">
+        Bu yazı belirli bir alana sığmadığında üç nokta ile gösterilecektir.
+    </p>
+
+    <div class="kutu">
+        <i><a>Bilişim Teknolojileri</a></i>
+    </div>
+
+    <script>
+        document.addEventListener("mousemove", function(e) {
+
+            document.querySelectorAll(".goz").forEach(function(goz) {
+
+                let rect = goz.getBoundingClientRect();
+
+                let x = e.clientX - (rect.left + rect.width / 2);
+                let y = e.clientY - (rect.top + rect.height / 2);
+
+                let aci = Math.atan2(y, x);
+
+                let mesafe = 18;
+
+                let gozX = Math.cos(aci) * mesafe;
+                let gozY = Math.sin(aci) * mesafe;
+
+                goz.querySelector(".goz-bebegi").style.transform =
+                    `translate(${gozX}px, ${gozY}px)`;
+
+            });
+
+        });
+    </script>
+    <a href="link_resim.html"> diğer sayfa</a>
+
+</body>
+</html>

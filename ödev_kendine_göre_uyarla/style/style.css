@@ -1,0 +1,498 @@
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:white;
+    color:#172554;
+}
+
+#container{
+    width:100%;
+    margin:0 auto;
+}
+
+header{
+    width:100%;
+    min-height:70px;
+    padding:15px 7%;
+    background:#172554;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    color:white;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo span,
+.footer-logo span{
+    color:#f59e0b;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:0;
+    padding:0;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:14px;
+    padding:10px 13px;
+    border-radius:6px;
+    display:block;
+}
+
+nav ul li a:hover,
+nav ul li .aktif{
+    background:#f59e0b;
+    color:#172554;
+}
+
+#anasayfa{
+    min-height:350px;
+    padding:70px 7%;
+    background:linear-gradient(120deg,#172554,#2747a5);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.tanitim-yazi{
+    width:100%;
+    max-width:750px;
+    margin:auto;
+}
+
+.hosgeldin{
+    display:inline-block;
+    background:#344574;
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:12px;
+    margin-bottom:15px;
+}
+
+.tanitim-yazi h1{
+    font-size:40px;
+    margin:10px 0;
+}
+
+.tanitim-yazi h1 span{
+    color:#f59e0b;
+}
+
+.tanitim-yazi p{
+    font-size:15px;
+    line-height:1.8;
+    max-width:550px;
+    margin:15px auto;
+}
+
+.buton{
+    display:inline-block;
+    background:#f59e0b;
+    color:#172554;
+    padding:13px 22px;
+    border-radius:7px;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:bold;
+    margin:12px 5px;
+    transition:0.3s;
+}
+
+.buton:hover{
+    background:#ffc04b;
+    transform:translateY(-3px);
+}
+
+.buton.ikinci{
+    background:transparent;
+    border:1px solid white;
+    color:white;
+}
+
+.buton.ikinci:hover{
+    background:white;
+    color:#172554;
+}
+
+.bolum-baslik{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.bolum-baslik span{
+    color:#e99a19;
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.bolum-baslik h2{
+    margin:8px 0;
+    font-size:25px;
+    color:#172554;
+}
+
+.cizgi{
+    width:40px;
+    height:3px;
+    background:#f59e0b;
+    margin:10px auto;
+}
+
+#hakkimda{
+    padding:60px 7%;
+    background:#f0f4fa;
+}
+
+.hakkimda-icerik{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    max-width:1100px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border:1px solid #e2e8f0;
+    border-radius:10px;
+    box-shadow:0 3px 10px #00000008;
+}
+
+.profil{
+    width:150px;
+    height:150px;
+    min-width:150px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#ff9d00,#ed7500);
+    color:white;
+    font-size:55px;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 10px 20px #f59e0b40;
+}
+
+.hakkimda-yazi{
+    flex:1;
+}
+
+.hakkimda-yazi h3{
+    font-size:17px;
+}
+
+.hakkimda-yazi p{
+    font-size:13px;
+    line-height:1.7;
+    color:#475569;
+}
+
+.bilgi{
+    background:#e0f2fe;
+    border-left:3px solid #24459b;
+    padding:10px;
+    margin:7px 0;
+    border-radius:4px;
+    font-size:12px;
+}
+
+#calismalar{
+    padding:60px 7%;
+    background:white;
+}
+
+.proje-liste{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.proje{
+    border:1px solid #dce3ed;
+    border-radius:10px;
+    overflow:hidden;
+    background:white;
+    box-shadow:0 3px 10px #00000010;
+    transition:0.3s;
+}
+
+.proje:hover{
+    transform:translateY(-5px);
+}
+
+.proje-resim{
+    height:120px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    font-weight:bold;
+    color:white;
+    position:relative;
+}
+
+.turuncu{
+    background:linear-gradient(135deg,#ff7518,#e94c00);
+}
+
+.mavi{
+    background:linear-gradient(135deg,#4385fa,#1945c5);
+}
+
+.sari{
+    background:linear-gradient(135deg,#facc15,#e4a900);
+}
+
+.yesil{
+    background:linear-gradient(135deg,#10b981,#059669);
+}
+
+.etiket{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:#e11d48;
+    color:white;
+    font-size:10px;
+    padding:5px 10px;
+    border-radius:15px;
+}
+
+.proje-yazi{
+    padding:12px;
+}
+
+.proje-yazi h3{
+    font-size:13px;
+    margin:0 0 8px;
+}
+
+.proje-yazi p{
+    color:#64748b;
+    font-size:11px;
+    line-height:1.5;
+    min-height:35px;
+}
+
+.proje-yazi a{
+    color:#24459b;
+    text-decoration:none;
+    font-size:11px;
+    font-weight:bold;
+}
+
+#blog{
+    padding:60px 7%;
+    background:#f0f4fa;
+}
+
+.blog-liste{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.blog-kart{
+    background:white;
+    padding:25px;
+    border:1px solid #e2e8f0;
+    border-radius:10px;
+    border-top:3px solid #f59e0b;
+    box-shadow:0 3px 10px #00000010;
+    transition:0.3s;
+}
+
+.blog-kart:hover{
+    transform:translateY(-5px);
+}
+
+.blog-kart small{
+    color:#94a3b8;
+    font-size:10px;
+}
+
+.blog-kart h3{
+    font-size:15px;
+    margin:12px 0;
+}
+
+.blog-kart p{
+    font-size:12px;
+    line-height:1.6;
+    color:#64748b;
+}
+
+.blog-kart a{
+    color:#24459b;
+    text-decoration:none;
+    font-size:12px;
+    font-weight:bold;
+}
+
+#iletisim{
+    padding:60px 7%;
+    background:white;
+}
+
+.iletisim-icerik{
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:30px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.iletisim-bilgi{
+    background:linear-gradient(120deg,#172554,#2747a5);
+    color:white;
+    padding:25px;
+    border-radius:10px;
+    align-self:center;
+}
+
+.iletisim-bilgi h3{
+    font-size:18px;
+}
+
+.iletisim-bilgi p{
+    font-size:12px;
+    line-height:1.6;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+form label{
+    font-size:12px;
+    font-weight:bold;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #e5e7eb;
+    background:#f8fafc;
+    border-radius:6px;
+    font-family:Arial;
+    outline:none;
+}
+
+form input:focus,
+form textarea:focus{
+    border-color:#24459b;
+}
+
+form textarea{
+    height:100px;
+    resize:vertical;
+}
+
+form button{
+    width:90px;
+    padding:12px;
+    background:#f59e0b;
+    color:#172554;
+    border:none;
+    border-radius:7px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+form button:hover{
+    background:#ffc04b;
+}
+
+footer{
+    background:#101a31;
+    color:white;
+    padding:40px 7%;
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.footer-logo h3{
+    font-size:17px;
+}
+
+.footer-logo p{
+    color:#94a3b8;
+    font-size:12px;
+}
+
+.footer-bolum{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.footer-bolum h4{
+    font-size:13px;
+    margin:0 0 5px;
+}
+
+.footer-bolum a{
+    text-decoration:none;
+    color:#94a3b8;
+    font-size:12px;
+}
+
+.footer-bolum a:hover{
+    color:#f59e0b;
+}
+
+#whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    z-index:10;
+}
+
+#whatsapp img{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+#whatsapp img:hover{
+    transform:scale(1.15);
+}
+
+#instagram{
+    position:fixed;
+    bottom:90px;
+    right:20px;
+    z-index:10;
+}
+
+#instagram img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+#instagram img:hover{
+    transform:scale(1.15);
+}
