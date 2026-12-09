@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+            <title>metinden topcu olmaz</title>
+    </head>
+
+    <body>
+        <div id="dis">
+    <div id="orta">
+        <div id="ic">
+            <div id="enic"></div>
+        </div>
+    </div>
+</div>
+        
+    </body>
+    <style>
+        body{ background-color: antiquewhite;}
+
+        #dis{
+        width: min(560px, calc(100vw - 30px));
+        box-sizing: border-box;
+        height: 430px;
+        background-color: #13e700;
+        border: 7px solid black;
+        margin: 40px auto;
+        display: flex;
+        margin: auto;
+        }
+        #orta{
+        width: 440px;
+        height: 330px;
+        background-color: #26119c;
+        border: 7px solid black;
+        margin: 40px auto;
+        display: flex;
+        margin: auto;
+        }
+        #ic{
+        width: 300px;
+        height: 230px;
+        background-color: #f3db04;
+        border: 7px solid black;
+        margin: 40px auto;
+        display: flex;
+        margin: auto;
+        } 
+        #enic{
+        width: 180px;
+        height: 120px;
+        background-color: #e41616;
+        border: 7px solid black;
+        margin: 40px auto;
+        display: flex;
+        margin: auto;
+        }
+        div{text-align: center;}
+
+        @media (max-width: 650px){
+            #enic{display: none;}
+        }
+        @media (max-width: 500px){
+            #ic{display: none;}
+        }
+        @media (max-width: 420px){
+            #orta{display: none;}          
+        }
+        @media (max-width: 380px){
+            #dis{display: none;}
+        }
+
+    </style>
+</html>
