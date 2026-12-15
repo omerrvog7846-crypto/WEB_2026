@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Flex Sayfası</title>
+<style>
+.body{
+    background-color: beige;
+    align-items: center;
+}
+.dıskutu{
+    border: 1px solid black;
+    display: flex;
+    padding:  20px 20px;
+    border-radius: 10px;
+    gap: 20px;
+
+}
+.kutu{
+    border: 1px solid black;
+    flex: 1;
+   padding: 20px 20px;
+   border-radius: 10px;
+   text-align: center;
+   
+}
+@media screen and (max-width: 600px){
+    .dıskutu{flex-direction: column;}
+    
+}
+
+
+</style>
+    </head>
+<body>
+    <div class="dıskutu">
+            <div class="kutu">
+                <h2>Bilgisayar</h2>
+                <p>bilgisayar kullanımı</p>
+            </div>
+
+            <div class="kutu">
+                <h2>Yapay zeka</h2>
+                <p>Yapay zeka uygulamalarıı</p>
+            </div>
+
+            <div class="kutu">
+                <h2>Robotik</h2>
+                <p>Robotik uygulamaları</p>
+            </div>
+    </div>
+
+</body>
+    </html>
