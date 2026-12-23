@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <base href="https://cdnvideo.eba.gov.tr/internet/index_v3.html" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>MEB Erişim Engeli</title>
+    <link href="css/normalize.css" rel="stylesheet" type="text/css" />
+    <link href="font/font.css" rel="stylesheet" type="text/css" />
+    <link href="plugin/jquery.modal/jquery.modal.min.css" rel="stylesheet" type="text/css" />
+    <link href="css/style3.css" rel="stylesheet" type="text/css" />
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="block-image"><img alt="Bu sayfaya erişim engellenmiştir!" src="img/img.svg" /></div>
+
+        <div class="content">
+            <p><img alt="Milli Eğitim Bakanlığı Logosu" src="img/meb-logo.svg" /></p>
+			<h1>Sertifika Hatası!</h1>
+                <div class="response" style="margin-left: 5px;">
+                    <p>Erişmeye çalıştığınız sayfada sertifika problemi bulunduğundan dolayı sayfaya erişim engellenmektedir.</p><br>
+
+                    <p><b>Sertifika Bilgileri:</b>
+                        *.yamaha-motor.eu  untrusted issuer
+                    </p>
+                    <p><b>Sayfa :</b>
+                        65.9.9.94
+                    </p>
+                    <p><b>IP Adresiniz  :</b>
+                        95.1.30.136
+                    </p>
+                </div><br>
+
+          
+
+           
+            <div class="search">
+                <div class="search-form">
+                    <form action="" id="search" method="get"><input type="hidden"
+                            value="https://www.eba.gov.tr/arama" /> <input autocomplete="off" class="form-control"
+                            id="q" placeholder="eba'da arama yapın" type="text" /><button class="btn searchBtn"
+                            title="Ara" type="submit"><img alt="" src="img/search.svg" /></button></form>
+                </div>
+            </div>
+
+            <div class="links">
+                <p class="normal-text external-link"><a href="http://www.meb.gov.tr" target="_blank"
+                        title="Milli Eğitim Bakanlığı Web Sitesi">meb.gov.tr</a></p>
+
+                <p class="normal-text external-link"><a href="http://www.eba.gov.tr" target="_blank"
+                        title="Eğitim Bilişim Ağı Web Sitesi">eba.gov.tr</a></p>
+
+                <p class="normal-text external-link"><a href="http://fatihprojesi.meb.gov.tr" target="_blank"
+                        title="Fatih Projesi Web Sitesi">fatihprojesi.meb.gov.tr</a></p>
+
+                <p class="normal-text game-link"><a href="http://mobilkod.eba.gov.tr/" target="_blank"
+                        title="Mobil Kod oynamak için tıkla">Mobil Kod oyna!</a></p>
+
+                <p class="normal-text game-link"><a href="http://myenglishpath.eba.gov.tr/" target="_blank"
+                        title="Mobil Kod oynamak için tıkla">My English Path oyna!</a></p>
+
+                
+            </div>
+        </div>
+
+        <footer class="info-bar" style="margin-bottom: -7%;">
+            <p>Erişim sorunu yaşadığınız sayfalara ilişkin taleplerinizi <a class="text-link"
+                    href="https://fatihpys.eba.gov.tr/VTM/VWVTM_ErisimKontrolSistemi/Index"
+                    target="_blank">buraya tıklayarak</a> iletebilirsiniz.</p>
+        </footer>
+    </div>
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="plugin/jquery.modal/jquery.modal.min.js"></script>
+    <script src="js/script.js?1563285959"></script>
+</body>
+
+</html>
