@@ -1,2 +1,3 @@
-alert{"ABC.com* Hoşgeldiniz"}
-
+alert{"ABC.com* Hoşgeldiniz"}+++++++++++++
++++++++++++++
+BBBB+++++++++++++++++++
