@@ -1,0 +1,2 @@
+alert{"ABC.com* Hoşgeldiniz"}
+
