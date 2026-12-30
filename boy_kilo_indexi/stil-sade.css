@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    min-height: 100vh;
+    background: #f2f4f5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+.sayfa {
+    width: 100%;
+    max-width: 620px;
+    margin: 45px auto;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+header {
+    padding: 25px 30px 20px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+h1 {
+    margin: 0 0 10px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #333;
+}
+
+header p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.hesaplama {
+    padding: 25px 30px 30px;
+}
+
+h2 {
+    margin: 0 0 22px;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.form-grup {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    height: 42px;
+    padding: 0 11px;
+    border: 1px solid #cfcfcf;
+    border-radius: 4px;
+    background: #fff;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #558b8b;
+}
+
+button {
+    width: 100%;
+    height: 42px;
+    margin-top: 4px;
+    border: 0;
+    border-radius: 4px;
+    background: #477f80;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #396c6d;
+}
+
+#sonuc {
+    display: none;
+    margin-top: 18px;
+    padding: 12px;
+    border: 1px solid #d5e5e5;
+    border-radius: 4px;
+    background: #f1f8f8;
+    color: #315f60;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#sonuc.sonuc,
+#sonuc.uyari {
+    display: block;
+}
+
+#sonuc.uyari {
+    border-color: #e7cccc;
+    background: #fff5f5;
+    color: #984848;
+}
+
+footer {
+    padding: 14px 30px;
+    border-top: 1px solid #e5e5e5;
+    color: #888;
+    font-size: 12px;
+}
+
+@media (max-width: 480px) {
+    .sayfa {
+        margin: 15px auto;
+    }
+
+    header,
+    .hesaplama {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    footer {
+        padding-left: 20px;
+    }
+}
