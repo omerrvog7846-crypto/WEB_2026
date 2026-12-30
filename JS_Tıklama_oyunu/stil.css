@@ -1,0 +1,17 @@
+.kart{
+    border: 1px solid gray;
+    border-radius: 10px;
+    background-color:bisque;
+    width: 400px;
+    height: 400px;
+    text-align: center;
+}
+#button1{
+    border: 1px solid gray;
+    border-radius: 50%;
+    background-color: rgb(221, 220, 211);
+    width: 150px;
+    height: 150px;
+    text-align: center;
+}
+#button2{}
