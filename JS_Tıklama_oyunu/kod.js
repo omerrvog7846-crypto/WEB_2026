@@ -1,5 +1,5 @@
-let say=0
-let say=10
+let sayı=0
+let hedef=10
 function artir(){
     if(sayi)
 }

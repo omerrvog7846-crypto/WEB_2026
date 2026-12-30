@@ -15,3 +15,7 @@ kart{
     text-align: center;
 }
 #button2{}
+#button1:active{
+    transform:scale(0,97);
+    background-color: aliceblue;
+ }
